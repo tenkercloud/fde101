@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="post-head">
+    {% if page.date %}<time class="post-date">{{ page.date | date: "%Y 年 %m 月 %d 日" }}</time>{% endif %}
+    <h1 class="post-title">{{ page.title }}</h1>
+    {% if page.summary %}<p class="post-summary">{{ page.summary }}</p>{% endif %}
+  </header>
+
+  <div class="post-body">
+    {{ content }}
+  </div>
+
+  <footer class="post-foot">
+    <a class="back-link" href="{{ '/' | relative_url }}">← 全部文章</a>
+    <div class="follow-box">
+      <p class="follow-title">看完这一篇，下一句想听什么？</p>
+      <p class="follow-desc">FDE 101 是一个持续的系列。有新文章时，会在这个号上先发。</p>
+    </div>
+  </footer>
+</article>

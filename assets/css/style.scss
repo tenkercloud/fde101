@@ -1,0 +1,337 @@
+---
+---
+:root {
+  --ink: #1c2128;
+  --ink-soft: #4a525c;
+  --ink-mute: #8a9199;
+  --line: #e6e9ee;
+  --blue: #3482ff;
+  --bg: #ffffff;
+  --bg-soft: #f7f8fa;
+  --navy: #0a1a2b;
+  --navy-soft: #12283d;
+  --measure: 43rem;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+               "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.85;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ---------- 页头 ---------- */
+.site-header {
+  background: var(--navy);
+  border-bottom: 1px solid rgba(255,255,255,.06);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.brand-mark {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  background: var(--blue);
+  display: inline-block;
+}
+
+.brand-name {
+  color: #fff;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: .3px;
+}
+
+.site-nav { display: flex; gap: 22px; }
+
+.site-nav a {
+  color: rgba(255,255,255,.72);
+  text-decoration: none;
+  font-size: 15px;
+  transition: color .15s;
+}
+
+.site-nav a:hover { color: #fff; }
+
+/* ---------- 首页 ---------- */
+.hero {
+  padding: 72px 0 40px;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero h1 {
+  font-size: 34px;
+  line-height: 1.35;
+  margin: 0 0 16px;
+  letter-spacing: -.5px;
+}
+
+.hero p {
+  font-size: 17px;
+  color: var(--ink-soft);
+  margin: 0;
+  max-width: 34em;
+}
+
+.article-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.article-list li { border-bottom: 1px solid var(--line); }
+
+.article-list li:last-child { border-bottom: none; }
+
+.article-list a {
+  display: block;
+  padding: 32px 0;
+  text-decoration: none;
+  color: inherit;
+}
+
+.article-list h2 {
+  font-size: 21px;
+  line-height: 1.5;
+  margin: 0 0 8px;
+  font-weight: 600;
+  transition: color .15s;
+}
+
+.article-list a:hover h2 { color: var(--blue); }
+
+.article-list p {
+  margin: 0 0 10px;
+  color: var(--ink-soft);
+  font-size: 16px;
+}
+
+.article-list time {
+  font-size: 13px;
+  color: var(--ink-mute);
+  letter-spacing: .3px;
+}
+
+/* ---------- 文章 ---------- */
+.post-head {
+  padding: 64px 0 32px;
+  border-bottom: 1px solid var(--line);
+}
+
+.post-date {
+  display: block;
+  font-size: 13px;
+  color: var(--ink-mute);
+  letter-spacing: .5px;
+  margin-bottom: 14px;
+}
+
+.post-title {
+  font-size: 32px;
+  line-height: 1.4;
+  margin: 0;
+  letter-spacing: -.4px;
+}
+
+.post-summary {
+  margin: 16px 0 0;
+  font-size: 17px;
+  color: var(--ink-soft);
+}
+
+.post-body { padding: 40px 0 24px; }
+
+.post-body > *:first-child { margin-top: 0; }
+
+.post-body h2 {
+  font-size: 22px;
+  line-height: 1.5;
+  margin: 48px 0 18px;
+  padding-left: 13px;
+  border-left: 4px solid var(--blue);
+  font-weight: 600;
+}
+
+.post-body h3 {
+  font-size: 18px;
+  margin: 34px 0 12px;
+  font-weight: 600;
+}
+
+.post-body p { margin: 0 0 22px; }
+
+.post-body strong { font-weight: 600; color: #0d1117; }
+
+.post-body a {
+  color: var(--blue);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(52,130,255,.32);
+}
+
+.post-body a:hover { border-bottom-color: var(--blue); }
+
+.post-body img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 28px 0;
+  border-radius: 10px;
+}
+
+.post-body blockquote {
+  margin: 26px 0;
+  padding: 16px 22px;
+  background: var(--bg-soft);
+  border-left: 3px solid var(--line);
+  color: var(--ink-soft);
+}
+
+.post-body blockquote p:last-child { margin-bottom: 0; }
+
+.post-body ul, .post-body ol { margin: 0 0 22px; padding-left: 24px; }
+
+.post-body li { margin-bottom: 10px; }
+
+.post-body hr {
+  border: none;
+  border-top: 1px solid var(--line);
+  margin: 44px 0;
+}
+
+.post-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 26px 0;
+  font-size: 15px;
+  display: block;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.post-body th, .post-body td {
+  border: 1px solid var(--line);
+  padding: 10px 14px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.post-body th { background: var(--bg-soft); font-weight: 600; }
+
+.post-body code {
+  background: var(--bg-soft);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: .9em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.post-body pre {
+  background: var(--bg-soft);
+  padding: 18px 20px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+.post-body pre code { background: none; padding: 0; }
+
+/* ---------- 文章页脚 ---------- */
+.post-foot {
+  padding: 32px 0 88px;
+  border-top: 1px solid var(--line);
+}
+
+.back-link {
+  display: inline-block;
+  color: var(--blue);
+  text-decoration: none;
+  font-size: 15px;
+  margin-bottom: 32px;
+}
+
+.follow-box {
+  background: var(--navy);
+  border-radius: 12px;
+  padding: 26px 28px;
+}
+
+.follow-title {
+  color: #fff;
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+
+.follow-desc {
+  color: rgba(255,255,255,.66);
+  font-size: 15px;
+  margin: 0;
+}
+
+/* ---------- 站点页脚 ---------- */
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 36px 0 56px;
+  background: var(--bg);
+}
+
+.footer-desc {
+  font-size: 14px;
+  color: var(--ink-soft);
+  margin: 0 0 6px;
+}
+
+.footer-meta {
+  font-size: 13px;
+  color: var(--ink-mute);
+  margin: 0;
+}
+
+.footer-meta a { color: var(--ink-mute); text-decoration: none; }
+
+/* ---------- 关于页 ---------- */
+.page-head { padding: 64px 0 32px; border-bottom: 1px solid var(--line); }
+.page-head h1 { font-size: 32px; margin: 0; letter-spacing: -.4px; }
+.page-body { padding: 40px 0 88px; }
+.page-body h2 { font-size: 20px; margin: 40px 0 16px; font-weight: 600; }
+.page-body p { margin: 0 0 22px; }
+
+/* ---------- 移动端 ---------- */
+@media (max-width: 720px) {
+  body { font-size: 16px; line-height: 1.8; }
+  .wrap { padding: 0 20px; }
+  .hero { padding: 48px 0 32px; }
+  .hero h1 { font-size: 26px; }
+  .post-head { padding: 44px 0 26px; }
+  .post-title { font-size: 25px; }
+  .post-body h2 { font-size: 20px; margin: 40px 0 16px; }
+  .post-body { padding: 32px 0 20px; }
+  .post-body table { white-space: normal; }
+  .post-foot { padding-bottom: 64px; }
+}

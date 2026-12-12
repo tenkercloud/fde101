@@ -1,0 +1,24 @@
+title: FDE 101
+description: 前线部署工程师的系统性研究。横向看生态，纵向看交付。
+url: https://tenker.xyz
+baseurl: ""
+lang: zh-CN
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: "posts"
+    values:
+      layout: post
+
+exclude:
+  - "*.txt"
+  - README.md

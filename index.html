@@ -1,0 +1,21 @@
+---
+layout: default
+title: 首页
+---
+<section class="hero">
+  <h1>前线部署工程师的<br>系统性研究</h1>
+  <p>横着看，是这个岗位从哪来、生态里都有谁；竖着看，是进场之后怎么把事做成。每篇只讲一个问题，讲完就停。</p>
+</section>
+
+<ul class="article-list">
+{% assign arts = site.pages | where_exp: "p", "p.path contains 'posts/'" | sort: "date" | reverse %}
+{% for a in arts %}
+  <li>
+    <a href="{{ a.url | relative_url }}">
+      <h2>{{ a.title }}</h2>
+      {% if a.summary %}<p>{{ a.summary }}</p>{% endif %}
+      <time>{{ a.date | date: "%Y 年 %m 月 %d 日" }}</time>
+    </a>
+  </li>
+{% endfor %}
+</ul>
