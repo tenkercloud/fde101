@@ -17,6 +17,8 @@
 
 html { -webkit-text-size-adjust: 100%; }
 
+html, body { overflow-x: hidden; max-width: 100%; }
+
 body {
   margin: 0;
   background: var(--bg);
@@ -187,6 +189,8 @@ body {
 
 .post-body p { margin: 0 0 22px; }
 
+.post-body, .post-title, .article-list h2, .hero h1 { overflow-wrap: break-word; word-break: break-word; }
+
 .post-body strong { font-weight: 600; color: #0d1117; }
 
 .post-body a {
@@ -199,6 +203,7 @@ body {
 
 .post-body img {
   display: block;
+  width: auto;
   max-width: 100%;
   height: auto;
   margin: 28px 0;
@@ -226,12 +231,13 @@ body {
 }
 
 .post-body table {
-  width: 100%;
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
   border-collapse: collapse;
   margin: 26px 0;
   font-size: 15px;
-  display: block;
-  overflow-x: auto;
   white-space: nowrap;
 }
 
